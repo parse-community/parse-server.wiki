@@ -1,27 +1,18 @@
-Parse Server is a new project, separate from the hosted Parse API service.  Our intention is to provide and support the growth of an open-source API server, and allow new developers to benefit from the powerful Parse client SDKs regardless of where their application logic and data is stored.
+Parse Server is a new project, separate from the hosted Parse API service. Our intention is to provide and support the growth of an open-source API server, and allow new developers to benefit from the powerful Parse client SDKs regardless of where their application logic and data is stored.
 
-Parse Server can be deployed to any infrastructure that can run Node.js. Parse Server works with the Express web application framework. It can be added to existing web applications, or run by itself. See the [list of prerequisites](https://github.com/ParsePlatform/parse-server/wiki/Parse-Server-Guide#prerequisites).
+Parse Server can be deployed to any infrastructure that can run Node.js. Parse Server works with the Express web application framework. It can be added to existing web applications, or run by itself. See the [list of prerequisites in the Parse Server Guide](http://parseplatform.github.io/docs/parse-server/guide/).
 
-### Documentation
+### Using Parse Server
 
-See the [Parse Server Guide](/ParsePlatform/parse-server/wiki/Parse-Server-Guide) to learn more about using Parse Server in your project.
+See the [Parse Server Guide](http://parseplatform.github.io/docs/parse-server/guide/) to learn more about using Parse Server in your project.
 
-### Migrating to Parse Server from hosted Parse
-
-The hosted version of Parse will be fully retired on January 30th, 2017. Migrate your existing Parse apps to your own Parse Server by following the [migration guide](https://parse.com/migration).
-
-### Development
+### Contributing to Parse Server
 
 See the [Development Guide](/ParsePlatform/parse-server/wiki/Development-Guide) to learn more about developing for Parse Server.
 
 ---
 
 ### Community links
-
-#### Migrating your data:
-
-* [Migrating your database to mLab](http://docs.mlab.com/migrating-from-parse/#choosing-a-plan)
-* [ObjectRocket](https://objectrocket.com/blog/mongodb/move-your-parse-data-to-objectrocket) - Migrating your database to ObjectRocket from Rackspace
 
 #### Tutorials on how to deploy your own Parse Server:
 
@@ -45,11 +36,6 @@ See the [Development Guide](/ParsePlatform/parse-server/wiki/Development-Guide) 
 * [Running Parse Server with HyperDev and mLab](https://github.com/ParsePlatform/parse-server/wiki/Running-Parse-Server-with-HyperDev-and-mLab) - Get Parse Server up and running in minutes, for free, with mLab and HyperDev
 * [Running Parse Dashboard with HyperDev](https://github.com/ParsePlatform/parse-server/wiki/Running-Parse-Dashboard-with-HyperDev) - Get Parse Dashboard up and running in minutes, for free, with HyperDev
 * [Adminca](http://adminca.com) - A third-party admin/data-browser for Parse apps.
-
-#### Hosted Parse Server and other 3rd party Services:
-
-* [SashiDo](https://www.sashido.io) - Affordable managed Parse Server hosting with care! Migration in a click. Auto Scaling. Simple and flexible pricing
-* [Back4app](http://blog.back4app.com/2016/03/01/quick-wizard-migration/) - A hosted solution for migrating your Parse app.
 
 #### Push Notifications Alternative Services:
 
