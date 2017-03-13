@@ -36,6 +36,7 @@ See the [Development Guide](/ParsePlatform/parse-server/wiki/Development-Guide) 
 * [Running Parse Server with HyperDev and mLab](https://github.com/ParsePlatform/parse-server/wiki/Running-Parse-Server-with-HyperDev-and-mLab) - Get Parse Server up and running in minutes, for free, with mLab and HyperDev
 * [Running Parse Dashboard with HyperDev](https://github.com/ParsePlatform/parse-server/wiki/Running-Parse-Dashboard-with-HyperDev) - Get Parse Dashboard up and running in minutes, for free, with HyperDev
 * [Adminca](http://adminca.com) - A third-party admin/data-browser for Parse apps.
+* [Bitnami docker compose](https://github.com/bitnami/bitnami-docker-parse) - Official Bitnami docker image 
 
 #### Push Notifications Alternative Services:
 
