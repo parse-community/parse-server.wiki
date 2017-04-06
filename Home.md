@@ -4,7 +4,7 @@ Parse Server can be deployed to any infrastructure that can run Node.js. Parse S
 
 ### Using Parse Server
 
-See the [Parse Server Guide](http://docs.parseplatform.org//parse-server/guide/) to learn more about using Parse Server in your project.
+See the [Parse Server Guide](http://docs.parseplatform.org/parse-server/guide/) to learn more about using Parse Server in your project.
 
 ### Contributing to Parse Server
 

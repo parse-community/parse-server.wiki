@@ -15,12 +15,12 @@ mongodb://yourusername:yourpassword@yourmlabdatabaseaddress.mlab.com:yourdatabas
 
 ## Step 2: Running parse-server-example on HyperDev
 
-[HyperDev](https://hyperdev.com) provides a great way to instantly create and deploy Node.js applications for free.  We will use it to run the [parse-server-example](https://github.com/ParsePlatform/parse-server-example) application.
+[HyperDev](https://hyperdev.com) provides a great way to instantly create and deploy Node.js applications for free.  We will use it to run the [parse-server-example](https://github.com/parse-community/parse-server-example) application.
 
 Access hyperdev.com and you'll be given a sandbox app with a random name (usually of the form ```noun-noun```).  Sign in to HyperDev using your GitHub account.   Then, use the "Advanced Options" menu to import code from GitHub.  When prompted for the repository to import, enter
 
 ```
-ParsePlatform/parse-server-example
+parse-community/parse-server-example
 ```
 
 Now that the import is complete, we'll need to configure the application to point to our mLab database.  Modify the ```.env``` file, which stores private environment variables.

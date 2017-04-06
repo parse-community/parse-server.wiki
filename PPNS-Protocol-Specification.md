@@ -8,7 +8,7 @@ Parse Push Notification Service (PPNS) is a push notification service for Androi
 
 This page documents the PPNS protocol for users that wish to create their own PPNS-compatible server. This is primarily useful for users of the Parse IoT SDKs that want to create a PPNS-compatible server for their IoT devices.
 
-Most current Parse Android apps use Google Cloud Messaging (GCM) for push, rather than PPNS, so this guide is not relevant to most Parse Android apps. For guidelines how how to migrate Android apps using GCM to another service, see our [push migration guide](https://github.com/ParsePlatform/parse-server/wiki/Push).
+Most current Parse Android apps use Google Cloud Messaging (GCM) for push, rather than PPNS, so this guide is not relevant to most Parse Android apps. For guidelines how how to migrate Android apps using GCM to another service, see our [push migration guide](https://github.com/parse-community/parse-server/wiki/Push).
 
 # Protocol
 
