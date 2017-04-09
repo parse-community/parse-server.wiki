@@ -8,7 +8,7 @@ See the [Parse Server Guide](http://docs.parseplatform.org/parse-server/guide/) 
 
 ### Contributing to Parse Server
 
-See the [Development Guide](/parse-community/parse-server/wiki/Development-Guide) to learn more about developing for Parse Server.
+See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#development-guide) to learn more about developing for Parse Server.
 
 ---
 
@@ -16,7 +16,7 @@ See the [Development Guide](/parse-community/parse-server/wiki/Development-Guide
 
 #### Tutorials on how to deploy your own Parse Server:
 
-* [Deploying to Heroku and mLab](https://github.com/parse-community/parse-server/wiki/Deploying-Parse-Server#deploying-to-heroku-and-mLab)
+* [Deploying to Heroku and mLab](http://docs.parseplatform.org/parse-server/guide/#deploying-to-heroku-and-mlab)
 * [Heroku Button](https://github.com/parse-community/parse-server-example) - The Parse-Server Example can be deployed using the Heroku Button
 * [How to set up Parse Server on AWS using AWS Elastic Beanstalk](http://mobile.awsblog.com/post/TxCD57GZLM2JR/How-to-set-up-Parse-Server-on-AWS-using-AWS-Elastic-Beanstalk)
 * [Parse Server AWS EC2 image provided by Bitnami](https://aws.amazon.com/marketplace/pp/B01BLQ17TO)
@@ -41,9 +41,7 @@ See the [Development Guide](/parse-community/parse-server/wiki/Development-Guide
 
 #### Push Notifications Alternative Services:
 
-* [CleverTap](https://clevertap.com/parse/) - Migrating push notifications to CleverTap
 * [OneSignal](https://onesignal.com/parse) - Migration tool for Push Notifications to OneSignal
-* [Pushwoosh](https://www.pushwoosh.com/parse/) - Push notification migration to Pushwoosh
 * [Pushwoosh Push Adapter on npm](https://www.npmjs.com/package/pushwoosh-parse-adapter) - Integrate Pushwoosh with Parse Server
 * [Urban Airship](https://www.urbanairship.com/parse-migration) - Push notification migration tool from Urban Airship
 
