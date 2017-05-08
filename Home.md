@@ -39,6 +39,11 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [Bitnami docker compose](https://github.com/bitnami/bitnami-docker-parse) - Official Bitnami docker image
 * [Ansible scripts](https://github.com/turkenh/ansible-parse) - Automatize installation of parse-server with anible
 
+#### Hosting services
+* [Buddy](https://buddy.com/parse) - Simple, scalable and fully-managed Parse Server hosting.
+* [SashiDo](http://www.sashido.io) - Parse Server hosting for busy people.
+* [back4app](http://back4app.com) - Parse Server Made Simple
+
 #### Push Notifications Alternative Services:
 
 * [OneSignal](https://onesignal.com/parse) - Migration tool for Push Notifications to OneSignal
