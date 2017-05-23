@@ -38,7 +38,7 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [Adminca](http://adminca.com) - A third-party admin/data-browser for Parse apps.
 * [Bitnami docker compose](https://github.com/bitnami/bitnami-docker-parse) - Official Bitnami docker image
 * [Ansible scripts](https://github.com/turkenh/ansible-parse) - Automate installation of parse-server with anible
-* _From Hero to Zero - run parse-server on Google Cloud Platform_ series by [Ran Hassid](https://github.com/ranhsd):
+* _From Zero to Hero - run parse-server on Google Cloud Platform_ series by [Ran Hassid](https://github.com/ranhsd):
     * [Part 0 - Introduction](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-0-introduction-54e7725c7ba0)
     * [Part 1 - Run parse-server and MongoDB locally with docker-compose](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-1-run-parse-server-and-mongodb-63a5f89f670d)
     * [Part 2 - Deploy and run parse-server on Google Container Engine](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-2-deploy-and-run-parse-server-86e5d93296a3)
