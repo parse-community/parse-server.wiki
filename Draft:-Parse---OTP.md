@@ -2,7 +2,7 @@ This draft describes the method and design of managing 2FA (2 factor auth) for u
 
 The most common method for 2FA is TOTP, Time based One Time Password. When setup, the user is required to provide a one time password that changes overtime in order to be able to create a session.
  
-TOTP is a standard available [here](https://tools.ietf.org/html/rfc6238) many 3rd party libraries implement TOTP wrappers for node.
+TOTP is a standard available [here](https://tools.ietf.org/html/rfc6238) many 3rd party libraries implement TOTP wrappers for node. [The otplib](https://www.npmjs.com/package/otplib) module seems well supported, popular and very interesting.
 
 # Setting up TOTP:
 
@@ -13,7 +13,7 @@ TOTP is a standard available [here](https://tools.ietf.org/html/rfc6238) many 3r
 5. The user confirms the OTP by entering one or two consecutive one time passwords
 6. The server verifies the user input
 7. The server enables 2FA for this account
-8. The server provides the recovery codes, should be readable / downloadable only ONCE (or for a short period of time) 
+8. The server provides the recovery codes, should be readable / downloadable only ONCE (or for a short period of time). The server could provide an iframe, html page for those.
 
 NB: before the tokens are verified 2FA is not enabled.
 
