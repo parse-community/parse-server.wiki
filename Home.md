@@ -61,6 +61,5 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [Parse Open Source Community](http://parseopensource.github.io/) - An unofficial community site with links and a Slack channel.
 
 #### iOS Resources
-
-* [Query Parse](https://itunes.apple.com/de/app/query-parse/id1170245634?l=en&mt=8) - Build and run SQL-liked queries to Parse Server (and parse.com) easily from your iOS device.
+* [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS) - A beautiful iOS client for managing your Parse apps.
 * [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8) - Manage your Parse instance on the go!
