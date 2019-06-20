@@ -44,7 +44,6 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
     * [Part 2 - Deploy and run parse-server on Google Container Engine](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-2-deploy-and-run-parse-server-86e5d93296a3)
 
 #### Hosting services
-* [Buddy](https://buddy.com/parse) - Simple, scalable and fully-managed Parse Server hosting.
 * [SashiDo](http://www.sashido.io) - Parse Server hosting for busy people.
 * [back4app](http://back4app.com) - Parse Server Made Simple
 
