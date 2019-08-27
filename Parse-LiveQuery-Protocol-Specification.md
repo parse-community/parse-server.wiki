@@ -11,12 +11,14 @@ The connect message is sent from a client to the LiveQuery server. It should be 
   "clientKey": "", //Optional
   "windowsKey": "", //Optional
   "masterKey": "", // Optional
-  "sessionToken": "" // Optional
+  "sessionToken": "", // Optional
+  "installationId": "" // Optional
 }
 ```
 * The `op` field must be `connect`.
 * The key field is optional. When you initialize the LiveQuery server with key pairs, the LiveQuery server will try to match the key field in the connect message with the given key pairs. If no key pair is provided when the LiveQuery server is initialized, the key field will be ignored.
 * The `sessionToken` field is optional. If you provide the `sessionToken`, when the LiveQuery get `ParseObject`'s updates from parse server, it will try to check whether the `sessionToken` fulfills the `ParseObject`'s ACL. The LiveQuery server will only send updates to clients whose `sessionToken` is fit for the `ParseObject`'s ACL.
+* The `installationId` field is optional. InstallationId is a identifier for a device. It can be used for monitoring.
 
 If a client connects to the LiveQuery server successfully, it will receive a response like
 ```javascript
