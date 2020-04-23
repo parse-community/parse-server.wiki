@@ -6,6 +6,7 @@ The connect message is sent from a client to the LiveQuery server. It should be 
 ```javascript
 {
   "op": "connect",
+  "applicationId": "",
   "restAPIKey": "",  // Optional 
   "javascriptKey": "", // Optional
   "clientKey": "", //Optional
