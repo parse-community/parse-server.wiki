@@ -45,18 +45,13 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 #### Hosting services
 * [SashiDo](http://www.sashido.io) - Parse Server hosting for busy people.
 * [back4app](http://back4app.com) - Parse Server Made Simple
+* [Node Chef](https://www.nodechef.com/parse-server)
 
 #### Push Notifications Alternative Services:
 
 * [OneSignal](https://onesignal.com/parse) - Migration tool for Push Notifications to OneSignal
 * [Pushwoosh Push Adapter on npm](https://www.npmjs.com/package/pushwoosh-parse-adapter) - Integrate Pushwoosh with Parse Server
 * [Urban Airship](https://www.urbanairship.com/parse-migration) - Push notification migration tool from Urban Airship
-
-#### Community discussions:
-
-* [Discussion: Using Parse Server in production](https://github.com/parse-community/parse-server/issues/1106) - Originally opened in March 2016, this thread discusses various developers' experiences with using Parse Server in production.
-* [Discussion: How much does it cost to host Parse Server?](https://github.com/parse-community/parse-server/issues/1174) - Also started in March 2016, in this thread the community discusses the costs associated with hosting your own Parse Server.
-* [Parse Open Source Community](http://parseopensource.github.io/) - An unofficial community site with links and a Slack channel.
 
 #### iOS Resources
 * [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS) - A beautiful iOS client for managing your Parse apps.
