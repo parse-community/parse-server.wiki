@@ -47,12 +47,6 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [back4app](http://back4app.com) - Parse Server Made Simple
 * [Node Chef](https://www.nodechef.com/parse-server)
 
-#### Push Notifications Alternative Services:
-
-* [OneSignal](https://onesignal.com/parse) - Migration tool for Push Notifications to OneSignal
-* [Pushwoosh Push Adapter on npm](https://www.npmjs.com/package/pushwoosh-parse-adapter) - Integrate Pushwoosh with Parse Server
-* [Urban Airship](https://www.urbanairship.com/parse-migration) - Push notification migration tool from Urban Airship
-
 #### iOS Resources
 * [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS) - A beautiful iOS client for managing your Parse apps.
 * [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8) - Manage your Parse instance on the go!
