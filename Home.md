@@ -28,12 +28,9 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [docker image](https://hub.docker.com/r/instainer/parse-server) - A docker image for running parse-server quickly
 * [IBM Bluemix](http://ibm.co/1Z00gMw) - Migrating your Parse apps to Bluemix on IBM Cloud
 * [Kontena](http://blog.kontena.io/how-to-install-and-run-private-parse-server-in-production/) - How to install and run Parse Server
-* [Pivotal Web Services Parse Server](https://github.com/cf-platform-eng/pws-parse-server)
-* [parse-anywhere](https://github.com/flovilmart/parse-anywhere) - A module for emulating hosted cloud code behavior and modules
 * [Guide for deploying on Docker (French)](https://medium.com/@DidierFranc/parse-com-ferme-parse-s-ouvre-cd426118fbbd)
 * [Running Parse Server with HyperDev and mLab](https://github.com/parse-community/parse-server/wiki/Running-Parse-Server-with-HyperDev-and-mLab) - Get Parse Server up and running in minutes, for free, with mLab and HyperDev
 * [Running Parse Dashboard with HyperDev](https://github.com/parse-community/parse-server/wiki/Running-Parse-Dashboard-with-HyperDev) - Get Parse Dashboard up and running in minutes, for free, with HyperDev
-* [Adminca](http://adminca.com) - A third-party admin/data-browser for Parse apps.
 * [Bitnami docker compose](https://github.com/bitnami/bitnami-docker-parse) - Official Bitnami docker image
 * [Ansible scripts](https://github.com/turkenh/ansible-parse) - Automate installation of parse-server with anible
 * _From Zero to Hero - run parse-server on Google Cloud Platform_ series by [Ran Hassid](https://github.com/ranhsd):
