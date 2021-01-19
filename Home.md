@@ -44,6 +44,7 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [back4app](http://back4app.com) - Parse Server Made Simple
 * [Node Chef](https://www.nodechef.com/parse-server)
 
-#### iOS Resources
+#### Mobile apps!
 * [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS) - A beautiful iOS client for managing your Parse apps.
 * [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8) - Manage your Parse instance on the go!
+* [Parse Dashboard for Android](https://github.com/bitterbit/Parse-Dashboard-Android)
