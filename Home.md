@@ -10,9 +10,21 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 
 ---
 
-### Community links
+### Parse Platform Hosting Services
+<!-- Keep in alphabetical order for neutrality -->
 
-#### Tutorials on how to deploy your own Parse Server:
+* [back4app](https://www.back4app.com)
+* [Node Chef](https://www.nodechef.com/parse-server)
+* [SashiDo](https://www.sashido.io)
+
+### Mobile Dashboard Apps
+<!-- Keep in alphabetical order for neutrality -->
+
+* [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS)
+* [Parse Dashboard for Android](https://github.com/bitterbit/Parse-Dashboard-Android)
+* [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8)
+
+### Tutorials
 
 * [Deploying to Heroku and mLab](http://docs.parseplatform.org/parse-server/guide/#deploying-to-heroku-and-mlab)
 * [Heroku Button](https://github.com/parse-community/parse-server-example) - The Parse-Server Example can be deployed using the Heroku Button
@@ -38,17 +50,3 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
     * [Part 1 - Run parse-server and MongoDB locally with docker-compose](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-1-run-parse-server-and-mongodb-63a5f89f670d)
     * [Part 2 - Deploy and run parse-server on Google Container Engine](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-2-deploy-and-run-parse-server-86e5d93296a3)
 * [Setting up Parse Server and Parse Dashboard on Google Cloud Platform](https://medium.com/@b.stillitano95/setting-up-a-public-parse-instance-in-2020-with-parse-server-and-parse-dashboard-555e9b5ac16a) (April 2020)
-
-#### Parse Platform Hosting Services
-<!-- Keep in alphabetical order for neutrality -->
-
-* [back4app](https://www.back4app.com)
-* [Node Chef](https://www.nodechef.com/parse-server)
-* [SashiDo](https://www.sashido.io)
-
-#### Mobile Apps
-<!-- Keep in alphabetical order for neutrality -->
-
-* [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS)
-* [Parse Dashboard for Android](https://github.com/bitterbit/Parse-Dashboard-Android)
-* [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8)
