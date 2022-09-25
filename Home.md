@@ -37,7 +37,7 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [Run Parse-server on Google Cloud Platform](https://cloud.google.com/nodejs/resources/frameworks/parse-server)
 * [Microsoft Azure](https://azure.microsoft.com/en-us/blog/azure-welcomes-parse-developers/) - Migration guide
 * [Rackspace Cloud Servers](https://support.rackspace.com/how-to/migrating-from-parse-to-rackspace/) - Migrating to Rackspace cloud servers
-* [docker image](https://hub.docker.com/r/instainer/parse-server) - A docker image for running parse-server quickly
+* [Docker Image](https://hub.docker.com/r/instainer/parse-server) - A docker image for running parse-server quickly
 * [IBM Bluemix](http://ibm.co/1Z00gMw) - Migrating your Parse apps to Bluemix on IBM Cloud
 * [Kontena](http://blog.kontena.io/how-to-install-and-run-private-parse-server-in-production/) - How to install and run Parse Server
 * [Guide for deploying on Docker (French)](https://medium.com/@DidierFranc/parse-com-ferme-parse-s-ouvre-cd426118fbbd)
@@ -45,8 +45,5 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [Running Parse Dashboard with HyperDev](https://github.com/parse-community/parse-server/wiki/Running-Parse-Dashboard-with-HyperDev) - Get Parse Dashboard up and running in minutes, for free, with HyperDev
 * [Bitnami docker compose](https://github.com/bitnami/bitnami-docker-parse) - Official Bitnami docker image
 * [Ansible scripts](https://github.com/turkenh/ansible-parse) - Automate installation of parse-server with anible
-* _From Zero to Hero - run parse-server on Google Cloud Platform_ series by [Ran Hassid](https://github.com/ranhsd):
-    * [Part 0 - Introduction](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-0-introduction-54e7725c7ba0)
-    * [Part 1 - Run parse-server and MongoDB locally with docker-compose](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-1-run-parse-server-and-mongodb-63a5f89f670d)
-    * [Part 2 - Deploy and run parse-server on Google Container Engine](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-2-deploy-and-run-parse-server-86e5d93296a3)
+* [From Zero to Hero - run Parse Server on Google Cloud Platform](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-0-introduction-54e7725c7ba0)
 * [Setting up Parse Server and Parse Dashboard on Google Cloud Platform](https://medium.com/@b.stillitano95/setting-up-a-public-parse-instance-in-2020-with-parse-server-and-parse-dashboard-555e9b5ac16a) (April 2020)
