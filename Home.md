@@ -45,5 +45,5 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
 * [Running Parse Dashboard with HyperDev](https://github.com/parse-community/parse-server/wiki/Running-Parse-Dashboard-with-HyperDev) - Get Parse Dashboard up and running in minutes, for free, with HyperDev
 * [Bitnami docker compose](https://github.com/bitnami/bitnami-docker-parse) - Official Bitnami docker image
 * [Ansible scripts](https://github.com/turkenh/ansible-parse) - Automate installation of parse-server with anible
-* [From Zero to Hero - run Parse Server on Google Cloud Platform](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-0-introduction-54e7725c7ba0)
-* [Setting up Parse Server and Parse Dashboard on Google Cloud Platform](https://medium.com/@b.stillitano95/setting-up-a-public-parse-instance-in-2020-with-parse-server-and-parse-dashboard-555e9b5ac16a) (April 2020)
+* [From Zero to Hero](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-0-introduction-54e7725c7ba0) - Run Parse Server on Google Cloud Platform
+* [Setting up Parse Server and Parse Dashboard on Google Cloud Platform](https://medium.com/@b.stillitano95/setting-up-a-public-parse-instance-in-2020-with-parse-server-and-parse-dashboard-555e9b5ac16a)
