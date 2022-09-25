@@ -39,12 +39,16 @@ See the [Development Guide](http://docs.parseplatform.org/parse-server/guide/#de
     * [Part 2 - Deploy and run parse-server on Google Container Engine](https://medium.com/@ran.hassid/from-zero-to-hero-run-parse-server-on-google-cloud-platform-part-2-deploy-and-run-parse-server-86e5d93296a3)
 * [Setting up Parse Server and Parse Dashboard on Google Cloud Platform](https://medium.com/@b.stillitano95/setting-up-a-public-parse-instance-in-2020-with-parse-server-and-parse-dashboard-555e9b5ac16a) (April 2020)
 
-#### Hosting services
-* [SashiDo](http://www.sashido.io) - Parse Server hosting for busy people.
-* [back4app](http://back4app.com) - Parse Server Made Simple
-* [Node Chef](https://www.nodechef.com/parse-server)
+#### Parse Platform Hosting Services
+<!-- Keep in alphabetical order for neutrality -->
 
-#### Mobile apps!
-* [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS) - A beautiful iOS client for managing your Parse apps.
-* [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8) - Manage your Parse instance on the go!
+* [back4app](https://www.back4app.com)
+* [Node Chef](https://www.nodechef.com/parse-server)
+* [SashiDo](https://www.sashido.io)
+
+#### Mobile Apps
+<!-- Keep in alphabetical order for neutrality -->
+
+* [Parse Dashboard for iOS](https://github.com/nathantannar4/Parse-Dashboard-for-iOS)
 * [Parse Dashboard for Android](https://github.com/bitterbit/Parse-Dashboard-Android)
+* [Parser](https://itunes.apple.com/br/app/parser-browse-manage-parse/id1102677107?mt=8)
